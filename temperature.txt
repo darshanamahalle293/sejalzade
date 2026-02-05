@@ -1,2 +1,2 @@
 distance=200
-password=ecact
+password=EC-ACT
